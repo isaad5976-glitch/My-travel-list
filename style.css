@@ -1,0 +1,130 @@
+
+body {
+    background-color: #fff4ef;
+    color: #40245c;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+}
+
+header {
+    background-color: #d8b9f0;
+    padding: 15px;
+}
+
+header h2 {
+    display: inline;
+    margin-right: 50px;
+}
+
+nav {
+    display: inline;
+}
+
+nav a {
+    color: #40245c;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.hero {
+    background-color: #ead8fa;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 38px;
+}
+
+.hero img {
+    width: 250px;
+    border-radius: 20px;
+}
+
+.about {
+    background-color: #f3dafa;
+    margin: 25px;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.heading {
+    font-size: 30px;
+}
+
+.places {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background-color: white;
+    width: 250px;
+    padding: 15px;
+    border: 2px solid #b28acb;
+    border-radius: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.card h3 {
+    color: #784c9c;
+}
+
+.dream {
+    background-color: #dfc1f5;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 20px;
+}
+
+footer {
+    background-color: #704b88;
+    color: white;
+    padding: 12px;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    .places {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 85%;
+    }
+
+    header h2 {
+        display: block;
+        margin: 10px;
+    }
+
+    nav {
+        display: block;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero img {
+        max-width: 90%;
+    }
+
+}
