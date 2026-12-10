@@ -1,3 +1,6 @@
+* {
+    box-sizing: border-box;
+}
 
 body {
     background-color: #fff4ef;
@@ -30,7 +33,7 @@ nav a {
 
 .hero {
     background-color: #ead8fa;
-    padding: 30px;
+    padding: 30px 20px;
 }
 
 .hero h1 {
@@ -39,6 +42,8 @@ nav a {
 
 .hero img {
     width: 250px;
+    max-width: 100%;
+    height: auto;
     border-radius: 20px;
 }
 
@@ -51,10 +56,12 @@ nav a {
 
 .heading {
     font-size: 30px;
+    padding: 0 15px;
 }
 
 .places {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     gap: 20px;
     padding: 20px;
@@ -99,15 +106,17 @@ footer {
     .places {
         flex-direction: column;
         align-items: center;
+        padding: 15px;
     }
 
     .card {
-        width: 85%;
+        width: 90%;
+        max-width: 340px;
     }
 
     header h2 {
         display: block;
-        margin: 10px;
+        margin: 0 0 10px 0;
     }
 
     nav {
@@ -115,16 +124,21 @@ footer {
     }
 
     nav a {
-        margin: 5px;
-        font-size: 14px;
+        margin: 0 10px;
+        font-size: 15px;
     }
 
     .hero h1 {
         font-size: 28px;
     }
 
-    .hero img {
-        max-width: 90%;
+    .heading {
+        font-size: 24px;
+    }
+
+    .about,
+    .dream {
+        margin: 15px;
     }
 
 }
